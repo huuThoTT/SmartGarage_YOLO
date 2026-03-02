@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Node-RED UI Builder - Blank template</title>
+    <meta name="description" content="Node-RED UI Builder - Blank template">
+    <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+    <link type="text/css" rel="stylesheet" href="https://unpkg.com/bootstrap-vue@2.23.1/dist/bootstrap-vue.css" />
+    <link rel="icon" href="./images/node-blue.ico">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"/>
+    <link type="text/css" rel="stylesheet" href="./index.css" media="all">
+</head>
+<body>
+    <div id="app">
+        <myheader :keys="user"></myheader>
+        <mylogin v-show="!user.islogged" :keys="user"></mylogin>
+        <b-container v-show="user.islogged" fluid>
+            <router-view></router-view>
+        </b-container>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.js"></script>
+    <script src="https://unpkg.com/vue-router@3.5.4/dist/vue-router.js"></script>
+    <script src="https://unpkg.com/http-vue-loader@1.4.2/src/httpVueLoader.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-vue@2.23.1/dist/bootstrap-vue.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-vue@2.23.1/dist/bootstrap-vue-icons.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.2/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- <script src="https://unpkg.com/paho-mqtt@1.0.3/paho-mqtt.min.js"></script> -->
+    <script src="https://unpkg.com/paho-mqtt/mqttws31.min.js"></script>
+    <!-- THÊM CÁC DÒNG NÀY ĐỂ KẾT NỐI ĐẾN FIREBASE -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-database-compat.js"></script>
+    <script>
+      // Cấu hình Firebase của bạn
+      const firebaseConfig = {
+        apiKey: "AIzaSyDcw2es0mZMqHSTu6J_hnMJ7WV6SiamoFc",
+        authDomain: "esp32project-edb14.firebaseapp.com",
+        databaseURL: "https://esp32project-edb14-default-rtdb.firebaseio.com",
+        projectId: "esp32project-edb14",
+        storageBucket: "esp32project-edb14.firebasestorage.app",
+        messagingSenderId: "661790424912",
+        appId: "1:661790424912:web:709e62242b6f2d8b15f655",
+        measurementId: "G-RRXSZ3WM73"
+        };
+
+      // Khởi tạo Firebase
+      firebase.initializeApp(firebaseConfig);
+      console.log('Firebase đã được khởi tạo!');
+    </script>
+    <!-- KẾT THÚC PHẦN THÊM MỚI -->
+    <script src="./index.js" type="module"></script>
+    <script>
+    window.onload = function() {
+        try {
+            const id = localStorage.getItem('token') || null;
+            console.log('Token:', id);
+            const session = { topic: 'Startup', token: id };
+            console.log('Session:', session);
+        } catch (error) {
+            console.error('Error in window.onload:', error);
+        }
+    };
+    </script>
+</body>
+</html>

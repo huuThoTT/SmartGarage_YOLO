@@ -1,0 +1,2694 @@
+[
+    {
+        "id": "f687471ace14f594",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "92c3015217a4a7c4",
+        "type": "tab",
+        "label": "Car System Flow",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "eb3564b6df50dbec",
+        "type": "MySQLdatabase",
+        "name": "car_system",
+        "host": "127.0.0.1",
+        "port": "3306",
+        "db": "car_system",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "98ad36efb364bf66",
+        "type": "MySQLdatabase",
+        "name": "car_system_DB",
+        "host": "127.0.0.1",
+        "port": "3306",
+        "db": "car_system",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "74b7dc0b37596f40",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "aeec373576624ac8acb0dd3fdd429fee.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": "",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "68014b530e616e0c",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "cc5ab080a938bc89",
+        "type": "ui_group",
+        "name": "MQTT",
+        "tab": "",
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "c5871a6e11d84c61",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "f6e66a6d195888cf",
+        "type": "ui_tab",
+        "name": "Tab 1",
+        "icon": "dashboard",
+        "order": 1
+    },
+    {
+        "id": "133d6edadb2ff025",
+        "type": "ui_group",
+        "name": "Group 1",
+        "tab": "f6e66a6d195888cf",
+        "order": 1,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "your-mqtt-broker",
+        "type": "mqtt-broker",
+        "name": "HiveMQ Cloud",
+        "broker": "aeec373576624ac8acb0dd3fdd429fee.s1.eu.hivemq.cloud",
+        "port": "8883",
+        "tls": true,
+        "clientid": "",
+        "usetls": true
+    },
+    {
+        "id": "73c1af4f8d03963c",
+        "type": "inject",
+        "z": "f687471ace14f594",
+        "name": "inject",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 110,
+        "y": 220,
+        "wires": [
+            [
+                "8ae453075aa6aa22"
+            ]
+        ]
+    },
+    {
+        "id": "8ae453075aa6aa22",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "msg.topic = 'SELECT * '+\n            'FROM car_system.user;'\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 220,
+        "wires": [
+            [
+                "e227382fe0344b02"
+            ]
+        ]
+    },
+    {
+        "id": "e227382fe0344b02",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 470,
+        "y": 220,
+        "wires": [
+            [
+                "6e53edd8a2ec17f3"
+            ]
+        ]
+    },
+    {
+        "id": "6e53edd8a2ec17f3",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "Result",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 630,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "27b35d9e7970627c",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "user_info",
+        "url": "/tuts/get_user_info",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 120,
+        "y": 280,
+        "wires": [
+            [
+                "e2dc8d4eeb7a74bb"
+            ]
+        ]
+    },
+    {
+        "id": "e2dc8d4eeb7a74bb",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "msg.topic = `SELECT * FROM car_system.user \n             LEFT JOIN car_system.vehicle \n             ON user.id = vehicle.user_id \n             WHERE user.license_plate = '${msg.payload.license_plate}';`;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 280,
+        "wires": [
+            [
+                "985a5aaa582040c7"
+            ]
+        ]
+    },
+    {
+        "id": "985a5aaa582040c7",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 470,
+        "y": 280,
+        "wires": [
+            [
+                "7457de93aab3867a",
+                "68f73a28c69bd4f8"
+            ]
+        ]
+    },
+    {
+        "id": "68f73a28c69bd4f8",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 670,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "7457de93aab3867a",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "Result",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 670,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "16431f4895451642",
+        "type": "inject",
+        "z": "f687471ace14f594",
+        "name": "inject",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"license_plate\":\"43D1-99994\",\"password\":\"bb2d91d0fbbebe8719509ed0f865c63f\"}",
+        "payloadType": "json",
+        "x": 130,
+        "y": 1080,
+        "wires": [
+            [
+                "981a07eb25724516"
+            ]
+        ]
+    },
+    {
+        "id": "9d91c3b454153f1b",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "msg.payload",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 530,
+        "y": 1080,
+        "wires": []
+    },
+    {
+        "id": "981a07eb25724516",
+        "type": "http request",
+        "z": "f687471ace14f594",
+        "name": "login",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "http://127.0.0.1:1882/tuts/login",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 310,
+        "y": 1080,
+        "wires": [
+            [
+                "9d91c3b454153f1b"
+            ]
+        ]
+    },
+    {
+        "id": "f44842c499e7d560",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "add",
+        "url": "/tuts/add_user",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 110,
+        "y": 380,
+        "wires": [
+            [
+                "4c7886956d2f4317"
+            ]
+        ]
+    },
+    {
+        "id": "4c7886956d2f4317",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "let fields = []; // Mảng chứa các cặp key-value để tạo câu SET\nlet values = []; // Mảng chứa giá trị (có thể dùng cho prepared statement)\n\nfor (let key in msg.payload) {\n    if (msg.payload[key] != null && key != 'license_plate') { // Kiểm tra nếu không null\n        fields.push(`${key} = ?`);    // Thêm vào danh sách field với placeholder\n        values.push(msg.payload[key]); // Thêm giá trị tương ứng\n    }\n}\n\n// Ghép các cặp key-value thành câu lệnh SQL\nmsg.topic = `UPDATE car_system.user SET ${fields.join(\", \")} WHERE license_plate = ${msg.payload.license_plate}`;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 380,
+        "wires": [
+            [
+                "eda8e22c6e3a61d2",
+                "7aa3fa5c1b049aa0"
+            ]
+        ]
+    },
+    {
+        "id": "eda8e22c6e3a61d2",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 470,
+        "y": 380,
+        "wires": [
+            [
+                "11e1b603da91dd9a"
+            ]
+        ]
+    },
+    {
+        "id": "11e1b603da91dd9a",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 690,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "7aa3fa5c1b049aa0",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "msg.topic",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 480,
+        "y": 340,
+        "wires": []
+    },
+    {
+        "id": "d719f25a5c67473a",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "login",
+        "url": "/tuts/login",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 110,
+        "y": 580,
+        "wires": [
+            [
+                "32269524e1f8ec44"
+            ]
+        ]
+    },
+    {
+        "id": "32269524e1f8ec44",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "var license_plate = msg.payload.license_plate;\nvar pass_word = msg.payload.password;\n\nmsg.topic = `SELECT * FROM car_system.user\n            where license_plate = '${license_plate}'\n            and password = '${pass_word}';`\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 580,
+        "wires": [
+            [
+                "bd65aee3e3c3d30a"
+            ]
+        ]
+    },
+    {
+        "id": "bd65aee3e3c3d30a",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 450,
+        "y": 580,
+        "wires": [
+            [
+                "65cf0e80d13f8345"
+            ]
+        ]
+    },
+    {
+        "id": "65cf0e80d13f8345",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 670,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "e62a1c653c84b046",
+        "type": "switch",
+        "z": "f687471ace14f594",
+        "name": "modules",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "Login",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Logout",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "Startup",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 3,
+        "x": 420,
+        "y": 80,
+        "wires": [
+            [
+                "874ec1a760db3b45"
+            ],
+            [
+                "140324d1ebdd8abb"
+            ],
+            [
+                "833a14139dbbbf27"
+            ]
+        ]
+    },
+    {
+        "id": "874ec1a760db3b45",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "login",
+        "func": "flow.set(msg.token, msg.payload);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 650,
+        "y": 20,
+        "wires": [
+            [
+                "98f5fb0605485349",
+                "cca3ad5fe88556ad"
+            ]
+        ]
+    },
+    {
+        "id": "140324d1ebdd8abb",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "logout",
+        "func": "flow.set(msg.token, undefined);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 650,
+        "y": 80,
+        "wires": [
+            [
+                "cca3ad5fe88556ad",
+                "4c2f13063b8d6665"
+            ]
+        ]
+    },
+    {
+        "id": "833a14139dbbbf27",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "startup",
+        "func": "if(msg.token == undefined){\n    msg.session = undefined;\n    return msg;\n}\n\nvar details = flow.get(msg.token);\n\nif (details == undefined){\n    msg.session = undefined;\n}\n\nelse {\n    msg.session = \n    {\n        'uniqueid': details.session.uniqueid,\n        'user_id': details.session.user_id,\n        'user_code': details.session.user_code,\n        'user_name': details.session.user_name,\n        'start_Time': undefined\n    };\n\n    msg.payload = \n    {\n        'user_id': details.user.user_id,\n        'isActive': details.user.isActive,\n        'user_code': details.user.user_code,\n        'user_name': details.user.user_name,\n        'avatar': details.user.avatar\n    }\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 650,
+        "y": 140,
+        "wires": [
+            [
+                "cca3ad5fe88556ad",
+                "8daae17efdc84740"
+            ]
+        ]
+    },
+    {
+        "id": "98f5fb0605485349",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "msg.payload",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 850,
+        "y": 20,
+        "wires": []
+    },
+    {
+        "id": "33f6be088c8bc0b6",
+        "type": "link in",
+        "z": "f687471ace14f594",
+        "name": "link in 1",
+        "links": [
+            "cca3ad5fe88556ad"
+        ],
+        "x": 25,
+        "y": 100,
+        "wires": [
+            [
+                "d46ba8642fd73b37"
+            ]
+        ]
+    },
+    {
+        "id": "cca3ad5fe88556ad",
+        "type": "link out",
+        "z": "f687471ace14f594",
+        "name": "link out 1",
+        "mode": "link",
+        "links": [
+            "33f6be088c8bc0b6"
+        ],
+        "x": 825,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "8daae17efdc84740",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "debug startup",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 880,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "4c2f13063b8d6665",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "debug signup",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 880,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "a44e8b61a17b2ae1",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "report",
+        "url": "/tuts/report",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 110,
+        "y": 720,
+        "wires": [
+            [
+                "ada8befcf675f3af"
+            ]
+        ]
+    },
+    {
+        "id": "ada8befcf675f3af",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "msg.topic = 'SELECT * ' +\n    'FROM car_system.expense_report;'\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 720,
+        "wires": [
+            [
+                "e98b6b5aee1c584f"
+            ]
+        ]
+    },
+    {
+        "id": "e98b6b5aee1c584f",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 470,
+        "y": 720,
+        "wires": [
+            [
+                "704c489390013325",
+                "8f261eaf7c831fb2"
+            ]
+        ]
+    },
+    {
+        "id": "8f261eaf7c831fb2",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 670,
+        "y": 740,
+        "wires": []
+    },
+    {
+        "id": "704c489390013325",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "Result",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 670,
+        "y": 700,
+        "wires": []
+    },
+    {
+        "id": "c0afb448c7903052",
+        "type": "inject",
+        "z": "f687471ace14f594",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "1",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "12",
+        "payloadType": "num",
+        "x": 110,
+        "y": 880,
+        "wires": [
+            [
+                "5fd41cf6d5d0c07f",
+                "5fc02c1674c8d5cd",
+                "95142bb28d7a7b8b"
+            ]
+        ]
+    },
+    {
+        "id": "5fd41cf6d5d0c07f",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "function 1",
+        "func": "var max  = 32;\nvar min = 10;\nvar value = Math.floor(Math.random() * (max-min+1) + min);\nmsg.payload = value;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 840,
+        "wires": [
+            [
+                "f651588c4ee940cc"
+            ]
+        ]
+    },
+    {
+        "id": "5fc02c1674c8d5cd",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "function 2",
+        "func": "var max  = 100;\nvar min = 60;\nvar value = Math.floor(Math.random() * (max-min+1) + min);\nmsg.payload = value;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 900,
+        "wires": [
+            [
+                "df10c2e832dfe96e"
+            ]
+        ]
+    },
+    {
+        "id": "95142bb28d7a7b8b",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "function 3",
+        "func": "var precision = 100\nvar randomnum = Math.floor(Math.random() * (2 *precision -1 *precision));\nmsg.payload = (randomnum-1).toFixed(2);\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 960,
+        "wires": [
+            [
+                "60a3de4a73c3d5ff"
+            ]
+        ]
+    },
+    {
+        "id": "8f647b12e6bfba0f",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 540,
+        "y": 800,
+        "wires": []
+    },
+    {
+        "id": "f651588c4ee940cc",
+        "type": "mqtt out",
+        "z": "f687471ace14f594",
+        "name": "Temperature",
+        "topic": "/MQTT/Temp",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "74b7dc0b37596f40",
+        "x": 550,
+        "y": 840,
+        "wires": []
+    },
+    {
+        "id": "1aa0b25b7b79d2e1",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 540,
+        "y": 880,
+        "wires": []
+    },
+    {
+        "id": "df10c2e832dfe96e",
+        "type": "mqtt out",
+        "z": "f687471ace14f594",
+        "name": "Humidiity",
+        "topic": "/MQTT/Humidity",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "74b7dc0b37596f40",
+        "x": 540,
+        "y": 920,
+        "wires": []
+    },
+    {
+        "id": "d6f258b7c248ed3c",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 540,
+        "y": 960,
+        "wires": []
+    },
+    {
+        "id": "60a3de4a73c3d5ff",
+        "type": "mqtt out",
+        "z": "f687471ace14f594",
+        "name": "Pressure",
+        "topic": "/MQTT/Pressure",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "74b7dc0b37596f40",
+        "x": 540,
+        "y": 1000,
+        "wires": []
+    },
+    {
+        "id": "af60c1e8c55609ec",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "IoTParams",
+        "url": "/tuts/IoTParameters",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 120,
+        "y": 1200,
+        "wires": [
+            [
+                "584fc9320171ea26"
+            ]
+        ]
+    },
+    {
+        "id": "584fc9320171ea26",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "msg.topic = 'SELECT * FROM car_system.iot_field_monitoring;'\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 1200,
+        "wires": [
+            [
+                "b9dada2fc8337d27"
+            ]
+        ]
+    },
+    {
+        "id": "b9dada2fc8337d27",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 470,
+        "y": 1200,
+        "wires": [
+            [
+                "afa8e9657363ba4f",
+                "941894d0c9263489"
+            ]
+        ]
+    },
+    {
+        "id": "941894d0c9263489",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 790,
+        "y": 1200,
+        "wires": []
+    },
+    {
+        "id": "afa8e9657363ba4f",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "Result",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 610,
+        "y": 1200,
+        "wires": []
+    },
+    {
+        "id": "11eb939c37329a4e",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "update",
+        "url": "/tuts/update_info",
+        "method": "put",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 110,
+        "y": 520,
+        "wires": [
+            [
+                "d85a73c4e5219e88"
+            ]
+        ]
+    },
+    {
+        "id": "d85a73c4e5219e88",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "const crypto = global.get('nodeCrypto') || require('crypto');\n\nlet fields = [];\nlet values = [];\n\nfor (let key in msg.payload) {\n    if (msg.payload[key] != null && key !== 'license_plate') {\n        fields.push(`${key} = ?`);\n        values.push(key === 'password' ? crypto.createHash('md5').update(msg.payload[key]).digest('hex') : msg.payload[key]);\n    }\n}\n\nmsg.topic = `UPDATE car_system.user SET ${fields.join(\", \")} WHERE license_plate = ?`;\nmsg.params = [...values, msg.payload.license_plate];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 520,
+        "wires": [
+            [
+                "38a5d91f81f0b857"
+            ]
+        ]
+    },
+    {
+        "id": "38a5d91f81f0b857",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 450,
+        "y": 520,
+        "wires": [
+            [
+                "c64b8e35c46430ec"
+            ]
+        ]
+    },
+    {
+        "id": "c64b8e35c46430ec",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 670,
+        "y": 520,
+        "wires": []
+    },
+    {
+        "id": "f22e1ebc703a3dce",
+        "type": "inject",
+        "z": "f687471ace14f594",
+        "name": "inject",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"license_plate\":\"43D1-99994\"}",
+        "payloadType": "json",
+        "x": 110,
+        "y": 1140,
+        "wires": [
+            [
+                "6d70cabecdbb1fea"
+            ]
+        ]
+    },
+    {
+        "id": "e25b240a885f979f",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "msg.payload",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 510,
+        "y": 1140,
+        "wires": []
+    },
+    {
+        "id": "6d70cabecdbb1fea",
+        "type": "http request",
+        "z": "f687471ace14f594",
+        "name": "vehicle_history",
+        "method": "POST",
+        "ret": "txt",
+        "paytoqs": "body",
+        "url": "http://127.0.0.1:1882/tuts/vehicle_history",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 320,
+        "y": 1140,
+        "wires": [
+            [
+                "e25b240a885f979f"
+            ]
+        ]
+    },
+    {
+        "id": "2c908855cae318dd",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "signup",
+        "url": "/tuts/signup",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 110,
+        "y": 640,
+        "wires": [
+            [
+                "c0b07c4771920c6e"
+            ]
+        ]
+    },
+    {
+        "id": "c0b07c4771920c6e",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "var license_plate = msg.payload.license_plate;\nvar pass_word = msg.payload.password;\n\n// Dùng dấu nháy đơn để bảo vệ chuỗi và tránh SQL Injection\nmsg.topic = `INSERT INTO car_system.user (license_plate, password) ` +\n    `VALUES ('${license_plate}', '${pass_word}');`;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 640,
+        "wires": [
+            [
+                "13db107330101b13"
+            ]
+        ]
+    },
+    {
+        "id": "13db107330101b13",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 450,
+        "y": 640,
+        "wires": [
+            [
+                "742045c661cc1333"
+            ]
+        ]
+    },
+    {
+        "id": "742045c661cc1333",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 670,
+        "y": 640,
+        "wires": []
+    },
+    {
+        "id": "7c521e4748e6e8f1",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "vehicle",
+        "url": "/tuts/vehicle",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 110,
+        "y": 460,
+        "wires": [
+            [
+                "4fd28181b5af10b8"
+            ]
+        ]
+    },
+    {
+        "id": "4fd28181b5af10b8",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "msg.topic = `INSERT INTO vehicle (user_id, vehicle_type, color, license) `+\n            `VALUES (${msg.payload.user_id}, '${msg.payload.vehicle_type}', '${msg.payload.color}, '${msg.payload.license_plate}');`;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 460,
+        "wires": [
+            [
+                "13bbf3c05f235a3d"
+            ]
+        ]
+    },
+    {
+        "id": "13bbf3c05f235a3d",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 450,
+        "y": 460,
+        "wires": [
+            [
+                "0790f0d80ba8378f"
+            ]
+        ]
+    },
+    {
+        "id": "0790f0d80ba8378f",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 670,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "c7605e7fd02c2408",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "update vehicle",
+        "url": "/tuts/update_vehicle",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 130,
+        "y": 1260,
+        "wires": [
+            [
+                "82292b7353238c30"
+            ]
+        ]
+    },
+    {
+        "id": "82292b7353238c30",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "msg.topic = `UPDATE vehicle SET vehicle_type = '${msg.payload.vehicle_type}', color = '${msg.payload.color}' where license = '${msg.payload.license_plate}';`;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 1260,
+        "wires": [
+            [
+                "fffbecc470071560"
+            ]
+        ]
+    },
+    {
+        "id": "fffbecc470071560",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 450,
+        "y": 1260,
+        "wires": [
+            [
+                "36c88d7bef508ad2"
+            ]
+        ]
+    },
+    {
+        "id": "36c88d7bef508ad2",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 670,
+        "y": 1260,
+        "wires": []
+    },
+    {
+        "id": "987090eaeefe2ca4",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "problem",
+        "url": "/tuts/problem",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 120,
+        "y": 1320,
+        "wires": [
+            [
+                "dafed82e7f110073"
+            ]
+        ]
+    },
+    {
+        "id": "dafed82e7f110073",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "msg.topic = `INSERT INTO problem_history (problem, date_time) `+\n            `VALUES ('${msg.payload.problem}', '${msg.payload.date_time}');`\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 1320,
+        "wires": [
+            [
+                "27d15cd34fca7472"
+            ]
+        ]
+    },
+    {
+        "id": "27d15cd34fca7472",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 450,
+        "y": 1320,
+        "wires": [
+            [
+                "cf4ed388099a2efb"
+            ]
+        ]
+    },
+    {
+        "id": "cf4ed388099a2efb",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 670,
+        "y": 1320,
+        "wires": []
+    },
+    {
+        "id": "08364195a85aecbf",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "problem_history",
+        "url": "/tuts/problem_history",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 100,
+        "y": 1380,
+        "wires": [
+            [
+                "b9ad226d186b991b"
+            ]
+        ]
+    },
+    {
+        "id": "b9ad226d186b991b",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "msg.topic = `SELECT * FROM problem_history;`\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 280,
+        "y": 1380,
+        "wires": [
+            [
+                "5fbdca84d2430db5"
+            ]
+        ]
+    },
+    {
+        "id": "5fbdca84d2430db5",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 450,
+        "y": 1380,
+        "wires": [
+            [
+                "109ece04998ca6bc"
+            ]
+        ]
+    },
+    {
+        "id": "109ece04998ca6bc",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 670,
+        "y": 1380,
+        "wires": []
+    },
+    {
+        "id": "604689c0be1b6112",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "vehicle infomation",
+        "url": "/tuts/vehicle_info",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 130,
+        "y": 1440,
+        "wires": [
+            [
+                "b82e876dc05509f2"
+            ]
+        ]
+    },
+    {
+        "id": "b82e876dc05509f2",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "msg.topic = `SELECT * FROM car_system.user u \nJOIN car_system.vehicle v\nON u.id = v.user_id\nWHERE u.license_plate = '${msg.payload.license_plate}';`\nconsole.log(msg.payload.license_plate)\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 1440,
+        "wires": [
+            [
+                "81f8c2558cfe2c7c"
+            ]
+        ]
+    },
+    {
+        "id": "81f8c2558cfe2c7c",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 470,
+        "y": 1440,
+        "wires": [
+            [
+                "28364b4466873428"
+            ]
+        ]
+    },
+    {
+        "id": "28364b4466873428",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 690,
+        "y": 1440,
+        "wires": []
+    },
+    {
+        "id": "530a89c128e67be2",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "vehicle history",
+        "url": "/tuts/vehicle_history",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 130,
+        "y": 1500,
+        "wires": [
+            [
+                "e4cdb3c8a4bae313"
+            ]
+        ]
+    },
+    {
+        "id": "e4cdb3c8a4bae313",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "msg.topic = `SELECT entry_time, exit_time FROM car_system.transactions t WHERE t.license_plate = '${msg.payload.license_plate}';`;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 1500,
+        "wires": [
+            [
+                "8a4b1d1d15a1db05"
+            ]
+        ]
+    },
+    {
+        "id": "8a4b1d1d15a1db05",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 490,
+        "y": 1500,
+        "wires": [
+            [
+                "7f8308c30609268e",
+                "6e485f78fb52e54d"
+            ]
+        ]
+    },
+    {
+        "id": "7f8308c30609268e",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 670,
+        "y": 1500,
+        "wires": []
+    },
+    {
+        "id": "6e485f78fb52e54d",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 620,
+        "y": 1560,
+        "wires": []
+    },
+    {
+        "id": "f5e317eb6f771c40",
+        "type": "inject",
+        "z": "f687471ace14f594",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"license_plate\":\"43D1-99994\"}",
+        "payloadType": "json",
+        "x": 110,
+        "y": 1560,
+        "wires": [
+            [
+                "e4cdb3c8a4bae313"
+            ]
+        ]
+    },
+    {
+        "id": "5906e5c2c6f87c6e",
+        "type": "mqtt in",
+        "z": "f687471ace14f594",
+        "name": "FireAlert",
+        "topic": "/MQTT/FireAlert",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "74b7dc0b37596f40",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 100,
+        "y": 1720,
+        "wires": [
+            [
+                "a4d81a5788fd9123",
+                "02e38d43b315bb4f",
+                "cd0c268baf6631e8"
+            ]
+        ]
+    },
+    {
+        "id": "02e38d43b315bb4f",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "function 4",
+        "func": "msg.topic = `INSERT INTO car_system.problem_history (problem, date_time) \n            VALUES ('${msg.payload}', NOW());`\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 1720,
+        "wires": [
+            [
+                "b84b0d05c45ea0a6"
+            ]
+        ]
+    },
+    {
+        "id": "b84b0d05c45ea0a6",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 490,
+        "y": 1720,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a4d81a5788fd9123",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "debug 5",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 210,
+        "y": 1800,
+        "wires": []
+    },
+    {
+        "id": "1ca5e8e02de15625",
+        "type": "ui_toast",
+        "z": "f687471ace14f594",
+        "position": "dialog",
+        "displayTime": "3",
+        "highlight": "",
+        "sendall": true,
+        "outputs": 1,
+        "ok": "OK",
+        "cancel": "",
+        "raw": true,
+        "className": "",
+        "topic": "WARNING",
+        "name": "WARNING",
+        "x": 450,
+        "y": 1660,
+        "wires": [
+            [
+                "72fbc3136b2e732b"
+            ]
+        ]
+    },
+    {
+        "id": "cd0c268baf6631e8",
+        "type": "ui_template",
+        "z": "f687471ace14f594",
+        "group": "133d6edadb2ff025",
+        "name": "",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "format": "<div style=\"color: red; font-weight: bold;\">\n    <i class=\"fa fa-fire\"></i>\n    {{msg.payload}}\n</div>",
+        "storeOutMessages": false,
+        "fwdInMessages": false,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 280,
+        "y": 1660,
+        "wires": [
+            [
+                "1ca5e8e02de15625"
+            ]
+        ]
+    },
+    {
+        "id": "72fbc3136b2e732b",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "debug 6",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 630,
+        "y": 1660,
+        "wires": []
+    },
+    {
+        "id": "bbdc1d24430e2387",
+        "type": "mqtt in",
+        "z": "f687471ace14f594",
+        "name": "Servo",
+        "topic": "/MQTT/Servo",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "74b7dc0b37596f40",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 90,
+        "y": 1920,
+        "wires": [
+            [
+                "1ba9314da62ff178"
+            ]
+        ]
+    },
+    {
+        "id": "1ba9314da62ff178",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "function 5",
+        "func": "if (msg.payload == \"servo1_e6b14296\") {\n    msg.topic = `INSERT INTO car_system.transactions (entry_time, license_plate) \n                VALUES (NOW(), '43D1-99994');`\n}\nelse if (msg.payload == \"servo2_e6b14296\") {\n    msg.topic = `UPDATE car_system.transactions \n                SET exit_time = NOW()  \n                WHERE license_plate = '43D1-99994' AND exit_time IS NULL;`\n}\nelse if (msg.payload == \"servo1_e72f6484\") {\n    msg.topic = `INSERT INTO car_system.transactions (entry_time, license_plate) \n                VALUES (NOW(), '43D1-45999');`\n}\nelse if (msg.payload == \"servo2_e72f6484\") {\n    msg.topic = `UPDATE car_system.transactions \n                SET exit_time = NOW()  \n                WHERE license_plate = '43D1-45999' AND exit_time IS NULL;`\n}\nelse if (msg.payload == \"servo1_d15aa57b\") {\n    msg.topic = `INSERT INTO car_system.transactions (entry_time, license_plate) \n                VALUES (NOW(), '51K-2292');`\n}\nelse if (msg.payload == \"servo2_d15aa57b\") {\n    msg.topic = `UPDATE car_system.transactions \n                SET exit_time = NOW()  \n                WHERE license_plate = '51K-2292' AND exit_time IS NULL;`\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 1900,
+        "wires": [
+            [
+                "4dca9ce880d9c6f6"
+            ]
+        ]
+    },
+    {
+        "id": "4dca9ce880d9c6f6",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 490,
+        "y": 1920,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "543130790bd0780d",
+        "type": "mqtt in",
+        "z": "f687471ace14f594",
+        "name": "Slot",
+        "topic": "/MQTT/Slot",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "74b7dc0b37596f40",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 90,
+        "y": 2020,
+        "wires": [
+            [
+                "eb74254c82043b6d"
+            ]
+        ]
+    },
+    {
+        "id": "eb74254c82043b6d",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "function 6",
+        "func": "if(msg.payload == \"slot1_in\"){\n    msg.topic = `UPDATE car_system.slot \n                SET is_available = 0\n                WHERE slot_id = 1;`\n}\nelse if (msg.payload == \"slot1_out\") {\n    msg.topic = `UPDATE car_system.slot \n                SET is_available = 1\n                WHERE slot_id = 1;`\n}\nelse if (msg.payload == \"slot2_in\") {\n    msg.topic = `UPDATE car_system.slot \n                SET is_available = 0\n                WHERE slot_id = 2;`\n}\nelse if (msg.payload == \"slot2_out\") {\n    msg.topic = `UPDATE car_system.slot \n                SET is_available = 1\n                WHERE slot_id = 2;`\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 2020,
+        "wires": [
+            [
+                "f91109987bd83738"
+            ]
+        ]
+    },
+    {
+        "id": "f91109987bd83738",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 490,
+        "y": 2020,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "75a6a32e12b6bc97",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "slot info",
+        "url": "/tuts/slots",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 90,
+        "y": 2120,
+        "wires": [
+            [
+                "0df5dc12123f8731"
+            ]
+        ]
+    },
+    {
+        "id": "0df5dc12123f8731",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "msg.topic = `SELECT * FROM car_system.slot ;`\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 2120,
+        "wires": [
+            [
+                "37b8492dc37ad8f5"
+            ]
+        ]
+    },
+    {
+        "id": "37b8492dc37ad8f5",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 470,
+        "y": 2120,
+        "wires": [
+            [
+                "70923b670a028180"
+            ]
+        ]
+    },
+    {
+        "id": "70923b670a028180",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 690,
+        "y": 2120,
+        "wires": []
+    },
+    {
+        "id": "a1723e92f7ca9e0c",
+        "type": "inject",
+        "z": "f687471ace14f594",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "/MQTT/FireAlert",
+        "payload": "FIRE! This is a test",
+        "payloadType": "str",
+        "x": 150,
+        "y": 2260,
+        "wires": [
+            [
+                "47a00c11423d684d"
+            ]
+        ]
+    },
+    {
+        "id": "47a00c11423d684d",
+        "type": "mqtt out",
+        "z": "f687471ace14f594",
+        "name": "",
+        "topic": "/MQTT/FireAlert",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "74b7dc0b37596f40",
+        "x": 400,
+        "y": 2260,
+        "wires": []
+    },
+    {
+        "id": "c41bcfaef6d0a91c",
+        "type": "mqtt in",
+        "z": "f687471ace14f594",
+        "name": "RFID Swipe",
+        "topic": "/MQTT/RFID_Swipe",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "74b7dc0b37596f40",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 2760,
+        "wires": [
+            [
+                "a77e7bc2c3414185"
+            ]
+        ]
+    },
+    {
+        "id": "a77e7bc2c3414185",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "Process RFID Swipe",
+        "func": "const uid = msg.payload.uid;\nconst action = msg.payload.action || msg.payload.gate;\n\nif (!uid) {\n    node.error(\"No UID provided in payload\", msg);\n    return null;\n}\n\n// Log input for debugging\nnode.warn(`Received UID: ${uid}, Action: ${action}`);\n\n// Set up parameterized query\nmsg.topic = 'SELECT * FROM car_system.user WHERE rfid_uid = ?';\nmsg.payload = [uid];\nmsg.uid = uid;\nmsg.action = action;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 2760,
+        "wires": [
+            [
+                "0d029b272be420d0"
+            ]
+        ]
+    },
+    {
+        "id": "0d029b272be420d0",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "Check User",
+        "x": 530,
+        "y": 2760,
+        "wires": [
+            [
+                "e0edf916b63aafa9",
+                "0d6cd55786976d1d"
+            ]
+        ]
+    },
+    {
+        "id": "0d6cd55786976d1d",
+        "type": "debug",
+        "z": "f687471ace14f594",
+        "name": "Check User Result",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 730,
+        "y": 2700,
+        "wires": []
+    },
+    {
+        "id": "e0edf916b63aafa9",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "Swipe Logic",
+        "func": "const uid = msg.uid;\nconst action = msg.action;\nconst user = msg.payload.length > 0 ? msg.payload[0] : null;\n\n// Quét lần 1: Đăng ký RFID\nif (!user && action === 'entry') {\n    // Kiểm tra xem license_plate đã tồn tại chưa\n    msg.topic = 'SELECT * FROM car_system.user WHERE license_plate = ?';\n    msg.payload = [`TEMP_${uid}_${Date.now()}`];\n    msg.uid = uid;\n    msg.action = action;\n    msg.temp_license_plate = `TEMP_${uid}_${Date.now()}`;\n    return [msg, null];\n}\n\n// Kiểm tra trạng thái giao dịch hiện tại\nmsg.topic = 'SELECT * FROM car_system.transactions WHERE license_plate = ? AND exit_time IS NULL';\nmsg.payload = [user ? user.license_plate : `TEMP_${uid}_${Date.now()}`];\nmsg.user = user;\nmsg.uid = uid;\nmsg.action = action;\n\nreturn [msg, null];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 730,
+        "y": 2760,
+        "wires": [
+            [
+                "8e4e3be6325f6498"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "8e4e3be6325f6498",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "Check Transaction",
+        "x": 930,
+        "y": 2760,
+        "wires": [
+            [
+                "89b2df884d1e7788"
+            ]
+        ]
+    },
+    {
+        "id": "89b2df884d1e7788",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "Process Transaction",
+        "func": "const user = msg.user;\nconst uid = msg.uid;\nconst action = msg.action;\nconst transaction = msg.payload.length > 0 ? msg.payload[0] : null;\nconst license_plate = user ? user.license_plate : msg.temp_license_plate || `TEMP_${uid}_${Date.now()}`;\n\n// Quét lần 1: Đăng ký\nif (!user && !transaction && action === 'entry') {\n    msg.topic = 'INSERT INTO car_system.user (rfid_uid, license_plate, password, role) VALUES (?, ?, \"default\", \"CLIENT\")';\n    msg.payload = [uid, license_plate];\n    msg.servo_action = null;\n    msg.payload_output = { servo_action: null, license_plate: license_plate, status: \"registered\" };\n    return [msg, { payload: null, topic: '/MQTT/Servo' }];\n}\n\n// Quét lần 2: Vào\nif (user && !transaction && action === 'entry') {\n    msg.topic = 'INSERT INTO car_system.transactions (license_plate, entry_time) VALUES (?, NOW())';\n    msg.payload = [license_plate];\n    msg.servo_action = '1';\n    msg.payload_output = { servo_action: '1', license_plate: license_plate, status: \"entry\" };\n    return [msg, { payload: '1', topic: '/MQTT/Servo' }];\n}\n\n// Quét lần 3: Ra\nif (user && transaction && action === 'exit') {\n    msg.topic = 'UPDATE car_system.transactions SET exit_time = NOW() WHERE id = ?';\n    msg.payload = [transaction.id];\n    msg.servo_action = '2';\n    msg.payload_output = { servo_action: '2', license_plate: license_plate, status: \"exit\" };\n    msg.next_topic = 'UPDATE car_system.user SET rfid_uid = NULL WHERE license_plate = ?';\n    msg.next_payload = [license_plate];\n    return [msg, { payload: '2', topic: '/MQTT/Servo' }];\n}\n\n// Trường hợp không hợp lệ\nmsg.topic = 'SELECT 1'; // Một câu truy vấn vô hại nhưng hợp lệ\nmsg.servo_action = null;\nmsg.payload_output = { servo_action: null, license_plate: null, status: \"invalid\" };\nreturn [msg, { payload: null, topic: '/MQTT/Servo' }];",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1130,
+        "y": 2760,
+        "wires": [
+            [
+                "25eb68daf8040428"
+            ],
+            [
+                "687ea8e21255aee3"
+            ]
+        ]
+    },
+    {
+        "id": "25eb68daf8040428",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "Update DB",
+        "x": 1330,
+        "y": 2720,
+        "wires": [
+            [
+                "432285f2047d9d7a"
+            ]
+        ]
+    },
+    {
+        "id": "432285f2047d9d7a",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "Check Clear RFID",
+        "func": "if (msg.next_topic && msg.next_payload) {\n    msg.topic = msg.next_topic;\n    msg.payload = msg.next_payload;\n    return msg;\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1530,
+        "y": 2720,
+        "wires": [
+            [
+                "5de11601b3e76ca8"
+            ]
+        ]
+    },
+    {
+        "id": "5de11601b3e76ca8",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "Clear RFID",
+        "x": 1730,
+        "y": 2720,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "687ea8e21255aee3",
+        "type": "mqtt out",
+        "z": "f687471ace14f594",
+        "name": "Control Servo",
+        "topic": "/MQTT/Servo",
+        "qos": "0",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "74b7dc0b37596f40",
+        "x": 1330,
+        "y": 2800,
+        "wires": []
+    },
+    {
+        "id": "mqtt_in_license_plate",
+        "type": "mqtt in",
+        "z": "f687471ace14f594",
+        "name": "License Plate Data",
+        "topic": "/MQTT/LicensePlate",
+        "qos": "0",
+        "datatype": "json",
+        "broker": "74b7dc0b37596f40",
+        "nl": false,
+        "rap": false,
+        "inputs": 0,
+        "x": 150,
+        "y": 2960,
+        "wires": [
+            [
+                "parse_payload"
+            ]
+        ]
+    },
+    {
+        "id": "parse_payload",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "Parse Payload",
+        "func": "const payload = msg.payload;\nconst uid = payload.uid;\nconst plate_number = payload.plate_number;\nconst event_type = payload.event_type;\nconst image_base64 = payload.image;\nif (!uid || !plate_number || !event_type || !image_base64) {\n    node.error('Missing payload fields', msg);\n    return null;\n}\nconst timestamp = new Date().getTime();\nconst filename = `${uid}_${event_type}_${timestamp}.jpg`;\nconst file_path = `/uibuilder/sample/src/images/${filename}`;\nmsg.file_path = file_path;\nmsg.image_base64 = image_base64;\nmsg.uid = uid;\nmsg.plate_number = plate_number;\nmsg.event_type = event_type;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 350,
+        "y": 2960,
+        "wires": [
+            [
+                "base64_decode"
+            ]
+        ]
+    },
+    {
+        "id": "base64_decode",
+        "type": "base64",
+        "z": "f687471ace14f594",
+        "name": "Decode Base64",
+        "action": "decode",
+        "property": "image_base64",
+        "x": 530,
+        "y": 2960,
+        "wires": [
+            [
+                "save_image"
+            ]
+        ]
+    },
+    {
+        "id": "save_image",
+        "type": "file",
+        "z": "f687471ace14f594",
+        "name": "Save Image",
+        "filename": "file_path",
+        "appendNewline": false,
+        "createDir": true,
+        "overwriteFile": true,
+        "x": 710,
+        "y": 2960,
+        "wires": [
+            [
+                "e4bb68b05d55b14b"
+            ]
+        ]
+    },
+    {
+        "id": "mysql_update_user",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "Update User",
+        "x": 1090,
+        "y": 2900,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e4bb68b05d55b14b",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "Prepare SQL",
+        "func": "const payload = msg.payload;\nconst uid = msg.payload.uid;\nconst plate_number = msg.payload.plate_number;\nconst event_type = msg.payload.event_type;\nconst image_base64 = msg.payload.image;\n\nif (!uid || !plate_number || !event_type || !image_base64) {\n    node.error('Missing payload fields', msg);\n    return null;\n}\n\n// Nếu là sự kiện \"entry\" (xe vào)\nif (event_type === 'entry') {\n    // Cập nhật transaction cho xe vào\n    msg.topic = 'UPDATE car_system.transactions SET license_plate = ?, entry_image = ? WHERE license_plate LIKE ? AND exit_time IS NULL ORDER BY entry_time DESC LIMIT 1';\n    msg.payload = [plate_number, image_base64, `TEMP_${uid}%`];\n    \n    // Log\n    node.warn(`Updating entry transaction for UID ${uid} with plate ${plate_number}`);\n    \n    // Chuẩn bị message để cập nhật user\n    const msg2 = {\n        topic: 'UPDATE car_system.user SET license_plate = ? WHERE rfid_uid = ?',\n        payload: [plate_number, uid]\n    };\n    \n    return [msg2, msg];\n}\n// Nếu là sự kiện \"exit\" (xe ra)\nelse if (event_type === 'exit') {\n    // Cập nhật transaction cho xe ra\n    msg.topic = 'UPDATE car_system.transactions SET exit_image = ? WHERE license_plate = ? AND exit_time IS NOT NULL ORDER BY exit_time DESC LIMIT 1';\n    msg.payload = [image_base64, plate_number];\n    \n    // Log\n    node.warn(`Updating exit transaction for plate ${plate_number}`);\n    \n    return [null, msg];\n}\n\nreturn [null, null];",
+        "outputs": 2,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 890,
+        "y": 2960,
+        "wires": [
+            [
+                "mysql_update_user"
+            ],
+            [
+                "9a875633a60ffa38"
+            ]
+        ]
+    },
+    {
+        "id": "9a875633a60ffa38",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "Update Transaction",
+        "x": 1110,
+        "y": 3040,
+        "wires": [
+            [
+                "6a9b3bbc5aa9a91a"
+            ]
+        ]
+    },
+    {
+        "id": "6a9b3bbc5aa9a91a",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "Push Real-time Transactions",
+        "func": "// Sau khi cập nhật transaction, luôn refresh dữ liệu cho frontend\nmsg.topic = \"SELECT * FROM car_system.transactions ORDER BY entry_time DESC LIMIT 50\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1360,
+        "y": 3040,
+        "wires": [
+            [
+                "62f848c9ecfb9f55"
+            ]
+        ]
+    },
+    {
+        "id": "62f848c9ecfb9f55",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "Fetch Transactions",
+        "x": 1650,
+        "y": 3040,
+        "wires": [
+            [
+                "3ec77dab4b55a51c"
+            ]
+        ]
+    },
+    {
+        "id": "3ec77dab4b55a51c",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "Format UI Data",
+        "func": "msg.topic = 'transactions';\nmsg.payload = msg.payload.map(row => {\n    // Đảm bảo base64 image có định dạng đúng\n    let entry_image = row.entry_image ? \n        (row.entry_image.startsWith('data:image') ? row.entry_image : `data:image/jpeg;base64,${row.entry_image}`) : '';\n        \n    let exit_image = row.exit_image ?\n        (row.exit_image.startsWith('data:image') ? row.exit_image : `data:image/jpeg;base64,${row.exit_image}`) : '';\n        \n    return {\n        id: row.id,\n        license_plate: row.license_plate,\n        entry_time: row.entry_time,\n        exit_time: row.exit_time || '',\n        entry_image: entry_image,\n        exit_image: exit_image\n    };\n});\n\n// Send data to uibuilder\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1880,
+        "y": 3040,
+        "wires": [
+            [
+                "d46ba8642fd73b37"
+            ]
+        ]
+    },
+    {
+        "id": "3b7f73464653f592",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "license_plate",
+        "url": "/tuts/live",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 130,
+        "y": 2480,
+        "wires": [
+            [
+                "c665afd9373d2f43"
+            ]
+        ]
+    },
+    {
+        "id": "c665afd9373d2f43",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "QUERRY",
+        "func": "// Truy vấn dữ liệu\nmsg.topic = \"SELECT * FROM car_system.transactions ORDER BY entry_time DESC LIMIT 50\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 340,
+        "y": 2480,
+        "wires": [
+            [
+                "5d9251b2f95bb8de"
+            ]
+        ]
+    },
+    {
+        "id": "5d9251b2f95bb8de",
+        "type": "mysql",
+        "z": "f687471ace14f594",
+        "mydb": "eb3564b6df50dbec",
+        "name": "DB",
+        "x": 570,
+        "y": 2480,
+        "wires": [
+            [
+                "dd4094dcc91b1b38"
+            ]
+        ]
+    },
+    {
+        "id": "46f0f6982be1c76f",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 890,
+        "y": 2480,
+        "wires": []
+    },
+    {
+        "id": "dd4094dcc91b1b38",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "function 7",
+        "func": "// Định dạng dữ liệu cho HTTP response\nmsg.payload = msg.payload.map(row => {\n    // Đảm bảo base64 image có định dạng đúng\n    let entry_image = row.entry_image ? \n        (row.entry_image.startsWith('data:image') ? row.entry_image : `data:image/jpeg;base64,${row.entry_image}`) : '';\n        \n    let exit_image = row.exit_image ?\n        (row.exit_image.startsWith('data:image') ? row.exit_image : `data:image/jpeg;base64,${row.exit_image}`) : '';\n        \n    return {\n        id: row.id,\n        license_plate: row.license_plate,\n        entry_time: row.entry_time,\n        exit_time: row.exit_time || '',\n        entry_image: entry_image,\n        exit_image: exit_image\n    };\n});\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 740,
+        "y": 2480,
+        "wires": [
+            [
+                "46f0f6982be1c76f"
+            ]
+        ]
+    },
+    {
+        "id": "98cfed7c8ed57756",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "",
+        "url": "output.jpg",
+        "method": "get",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 140,
+        "y": 2600,
+        "wires": [
+            [
+                "5eb900fc63b5a7de"
+            ]
+        ]
+    },
+    {
+        "id": "5eb900fc63b5a7de",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "Get Image",
+        "func": "const fs = global.get('fs') || require('fs');\nconst path = require('path');\nconst imgPath = path.join(__dirname, 'output.jpg');\nconst img = fs.readFileSync(imgPath);\n\nmsg.payload = img;\nmsg.headers = {\n    'Content-Type': 'image/jpeg',\n    'Cache-Control': 'no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0'\n};\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 2600,
+        "wires": [
+            [
+                "92f9664a07ecd9ef"
+            ]
+        ]
+    },
+    {
+        "id": "92f9664a07ecd9ef",
+        "type": "http response",
+        "z": "f687471ace14f594",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 590,
+        "y": 2600,
+        "wires": []
+    },
+    {
+        "id": "a36d3c45902dd7f8",
+        "type": "http in",
+        "z": "f687471ace14f594",
+        "name": "Plate Match Allow",
+        "url": "/tuts/plate_match_allow",
+        "method": "post",
+        "upload": false,
+        "swaggerDoc": "",
+        "x": 170,
+        "y": 2380,
+        "wires": [
+            [
+                "4aaa06bd7c473af3"
+            ]
+        ]
+    },
+    {
+        "id": "4aaa06bd7c473af3",
+        "type": "function",
+        "z": "f687471ace14f594",
+        "name": "function 8",
+        "func": "// msg.payload phải chứa uid\nif (!msg.payload || !msg.payload.uid) {\n    msg.payload = \"Missing UID\";\n    msg.statusCode = 400;\n    return [null, msg];\n}\nreturn [{ payload: msg.payload.uid, topic: \"/MQTT/PlateMatchAllow\" }, null];",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 2380,
+        "wires": [
+            [
+                "ef35f431d4652d9f"
+            ]
+        ]
+    },
+    {
+        "id": "ef35f431d4652d9f",
+        "type": "mqtt out",
+        "z": "f687471ace14f594",
+        "name": "/MQTT/PlateMatchAllow",
+        "topic": "/MQTT/PlateMatchAllow",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "74b7dc0b37596f40",
+        "x": 630,
+        "y": 2380,
+        "wires": []
+    },
+    {
+        "id": "1dc9e2e38c139de2",
+        "type": "mqtt in",
+        "z": "f687471ace14f594",
+        "name": "",
+        "topic": "/MQTT/PlateMatchAllow",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "74b7dc0b37596f40",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 370,
+        "y": 2320,
+        "wires": [
+            [
+                "4aaa06bd7c473af3"
+            ]
+        ]
+    },
+    {
+        "id": "d46ba8642fd73b37",
+        "type": "uibuilder",
+        "z": "f687471ace14f594",
+        "name": "sample",
+        "topic": "",
+        "url": "sample",
+        "okToGo": true,
+        "fwdInMessages": false,
+        "allowScripts": false,
+        "allowStyles": false,
+        "copyIndex": true,
+        "templateFolder": "blank",
+        "extTemplate": "",
+        "showfolder": false,
+        "reload": false,
+        "sourceFolder": "src",
+        "deployedVersion": "7.4.3",
+        "showMsgUib": false,
+        "title": "",
+        "descr": "",
+        "editurl": "vscode://fileC:\\Users\\baolo\\Downloads\\Node-Red_3\\Node-Red\\uibuilder/sample/?windowId=_blank",
+        "x": 210,
+        "y": 80,
+        "wires": [
+            [
+                "e62a1c653c84b046"
+            ],
+            []
+        ]
+    }
+]

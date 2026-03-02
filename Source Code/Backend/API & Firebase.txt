@@ -1,0 +1,2 @@
+Link Firebase: https://esp32project-edb14-default-rtdb.firebaseio.com/
+Link Gemini API: AIzaSyA12EQm0IlJQZ7ecycl64G34pAOwUCyDwY

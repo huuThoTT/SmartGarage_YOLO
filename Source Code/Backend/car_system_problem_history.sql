@@ -1,0 +1,52 @@
+-- MySQL dump 10.13  Distrib 8.0.42, for Win64 (x86_64)
+--
+-- Host: localhost    Database: car_system
+-- ------------------------------------------------------
+-- Server version	9.3.0
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!50503 SET NAMES utf8 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+
+--
+-- Table structure for table `problem_history`
+--
+
+DROP TABLE IF EXISTS `problem_history`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!50503 SET character_set_client = utf8mb4 */;
+CREATE TABLE `problem_history` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `problem` varchar(45) DEFAULT NULL,
+  `date_time` datetime DEFAULT NULL,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=53 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `problem_history`
+--
+
+LOCK TABLES `problem_history` WRITE;
+/*!40000 ALTER TABLE `problem_history` DISABLE KEYS */;
+INSERT INTO `problem_history` VALUES (1,'Smoke','2024-12-12 01:45:39'),(2,'Smoke','2024-12-13 22:50:05'),(3,'Smoke','2024-12-13 22:50:23'),(4,'Fire','2024-12-13 22:55:55'),(5,'Fire','2024-12-13 23:07:24'),(6,'Fire','2024-12-13 23:07:30'),(7,'Fire','2024-12-13 23:09:11'),(8,'Fire','2024-12-13 23:09:25'),(9,'Smoke','2024-12-13 23:20:20'),(10,'Smoke','2024-12-13 23:20:20'),(11,'Smoke','2024-12-13 23:20:20'),(12,'Smoke','2024-12-13 23:20:20'),(13,'Smoke','2024-12-13 23:21:31'),(14,'Smoke','2024-12-13 23:31:33'),(15,'Smoke','2024-12-13 23:32:48'),(16,'Smoke','2024-12-13 23:53:19'),(17,'Smoke','2024-12-13 23:59:14'),(18,'FIRE!','2024-12-16 10:44:11'),(19,'FIre!','2024-12-16 11:02:40'),(20,'FIRE!','2024-12-16 11:39:38'),(21,'Fire!','2024-12-20 21:04:53'),(22,'Fire!','2024-12-20 21:05:34'),(23,'Fire!','2024-12-20 21:06:25'),(24,'Smoke!','2024-12-20 21:07:29'),(25,'FIRE!','2024-12-20 22:45:14'),(26,'Fire!','2024-12-20 23:58:16'),(27,'FIRE!','2024-12-21 09:05:03'),(28,'FIRE!','2024-12-21 09:26:00'),(29,'FIRE!','2024-12-21 11:10:32'),(30,'FIRE!','2025-07-23 09:47:14'),(31,'FIRE!','2025-07-23 09:56:37'),(32,'FIRE!','2025-07-23 10:13:26'),(33,'FIRE!','2025-07-23 10:13:51'),(34,'FIRE!','2025-07-23 10:55:48'),(40,'FIRE! This is a test','2025-07-23 15:28:10'),(41,'FIRE! This is a test','2025-07-25 15:19:42'),(42,'FIRE!','2025-07-31 08:17:03'),(43,'FIRE!','2025-07-31 08:17:15'),(44,'FIRE!','2025-07-31 08:17:28'),(45,'FIRE!','2025-07-31 08:17:40'),(46,'FIRE!','2025-07-31 08:20:39'),(47,'FIRE!','2025-07-31 09:26:19'),(48,'FIRE!','2025-07-31 09:48:01'),(49,'FIRE!','2025-07-31 09:56:12'),(50,'FIRE!','2025-07-31 09:57:21'),(51,'FIRE!','2025-07-31 14:57:13'),(52,'FIRE! This is a test','2025-07-31 17:12:51');
+/*!40000 ALTER TABLE `problem_history` ENABLE KEYS */;
+UNLOCK TABLES;
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+
+-- Dump completed on 2025-07-31 21:56:54
