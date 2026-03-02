@@ -23,6 +23,3 @@ python detect.py --source 0
 Model Training
 yolo detect train data=dataset.yaml model=yolov8n.pt epochs=50 imgsz=640
 
-Author
-Tho Huu
-https://github.com/huuThoTT
